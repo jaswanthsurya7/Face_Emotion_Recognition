@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1a73e8, #673ab7);
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+            border-radius: 8px;
+        }
+        .left {
+            padding: 20px;
+            width: 300px;
+        }
+        .left h2 {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        .left ul {
+            list-style: none;
+            padding: 0;
+        }
+        .left ul li {
+            margin-bottom: 10px;
+        }
+        .right {
+            padding: 20px;
+            width: 300px;
+        }
+        .right h2 {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        .right input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .right button {
+            width: 100%;
+            padding: 10px;
+            background-color: #1a73e8;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .right .options {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px 0;
+        }
+        .right .options button {
+            width: 48%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <div class="left">
+                <h2>Why Zoom?</h2>
+                <ul>
+                    <li>One consistent enterprise experience</li>
+                    <li>Engineered & optimized to work reliably</li>
+                    <li>Up to 1,000 video participants & 49 videos on screen</li>
+                    <li>Easy-to-use, buy, deploy, and manage</li>
+                </ul>
+            </div>
+            <div class="right">
+                <h2>Sign Up</h2>
+                <input type="email" id="email" placeholder="Email Address">
+                <input type="password" id="password" placeholder="Password">
+                <input type="password" id="confirmPassword" placeholder="Confirm Password">
+                <button id="signupButton">Sign Up</button> <!-- Redirects to dashboard.html -->
+                <div class="options">
+                    <button>Sign Up with Google</button>
+                    <button>Sign Up with Facebook</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById("signupButton").addEventListener("click", function () {
+            // Redirect to the dashboard
+            window.location.href = "dashboard.html";
+        });
+    </script>
+</body>
+</html>
